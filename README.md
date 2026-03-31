@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Tanvi 👋
 
-<!--
-**Tanvi-yargattikar/Tanvi-yargattikar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Artificial Intelligence & Data Science Student  
+💡 Interested in Data Analytics, Machine Learning & Creative Tech  
+📊 Building projects that solve real-world problems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### 🔹 FINWISE – Personal Finance Advisor
+- Smart system to suggest investments based on user input
+- Integrated financial news for better decisions
+
+### 🔹 RoomEase – Hotel Management System
+- Database-driven system for managing bookings
+- Efficient handling of customer and room data
+
+### 🔹 Admission Predictor
+- ML model to predict admission chances
+- Used regression & data visualization
+
+---
+
+## 🛠️ Skills
+- Python, SQL, C  
+- Pandas, NumPy, Matplotlib, Scikit-learn  
+- Power BI, MySQL  
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/tanvi-yargattikar-1634782b6
